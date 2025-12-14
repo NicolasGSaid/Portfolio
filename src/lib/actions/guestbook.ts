@@ -4,13 +4,18 @@ import { revalidatePath } from "next/cache";
 import { prisma } from "@/lib/prisma";
 
 export async function getGuestbookEntries() {
-  const entries = await prisma.guestbookEntry.findMany({
-    orderBy: {
-      createdAt: "desc",
-    },
-  });
-
-  return entries;
+  try {
+    const entries = await prisma.guestbookEntry.findMany({
+      orderBy: {
+        createdAt: "desc",
+      },
+    });
+    return entries;
+  } catch (error) {
+    // Retorna array vazio se banco não estiver disponível
+    console.error("Erro ao buscar guestbook:", error);
+    return [];
+  }
 }
 
 export async function createGuestbookEntry(formData: FormData) {

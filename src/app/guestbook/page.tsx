@@ -5,6 +5,9 @@ import { GuestbookForm } from "./guestbook-form";
 import { BlurText } from "@/components/ui/blur-text";
 import { ShinyText } from "@/components/ui/shiny-text";
 
+// Força renderização dinâmica (não pre-renderiza no build)
+export const dynamic = "force-dynamic";
+
 function formatDate(date: Date) {
   return date.toLocaleDateString("pt-BR", {
     day: "numeric",
