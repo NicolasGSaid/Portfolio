@@ -13,7 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly" as ChangeFrequency,
       priority: 1,
     },
-    ...["/projects", "/blog", "/about", "/contact"].map((route) => ({
+    ...["/projects", "/blog", "/about", "/guestbook", "/contact"].map((route) => ({
       url: `${baseUrl}${route}`,
       lastModified: new Date(),
       changeFrequency: "monthly" as ChangeFrequency,
