@@ -3,7 +3,6 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, Calendar, Clock, User } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
-import { ViewCounter } from "@/components/shared";
 
 // Mock data - será substituído por MDX
 const posts = [
@@ -202,7 +201,6 @@ export default async function BlogPostPage({ params }: Props) {
             <Clock className="h-4 w-4" />
             {post.readTime} de leitura
           </span>
-          <ViewCounter slug={post.slug} trackView />
         </div>
       </header>
 
