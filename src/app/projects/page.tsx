@@ -12,33 +12,43 @@ export const metadata: Metadata = {
 
 const projects = [
   {
-    slug: "automation-boards-app",
-    title: "Automation Boards APP",
+    slug: "modernizacao-legado",
+    title: "Modernização de Legado",
     description:
-      "Aplicação de automação para Monday.com que sincroniza dados entre quadros distintos, eliminando entrada manual de dados e garantindo consistência de informações.",
+      "Projeto de modernização de uma aplicação legado, resolvendo débitos técnicos de back e front end com arquitetura moderna.",
     image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80",
-    tags: ["Monday.com", "Automação", "API REST", "TypeScript"],
-    github: "https://github.com/NicolasGSaid",
+    tags: ["C#", ".NET", "Refatoração", "Clean Code"],
+    github: "https://github.com/NicolasGSaid/ModernizacaoLegado",
     featured: true,
   },
   {
-    slug: "sistema-gestao-candidatos",
-    title: "Sistema Gestão Candidatos Salesforce",
+    slug: "todo-crud-fullstack",
+    title: "TODO List Fullstack",
     description:
-      "Sistema Enterprise de Gestão de Candidatos para Salesforce - 100% Completo com APIs, LWC, Batch Processing e Platform Events.",
-    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80",
-    tags: ["Salesforce", "Apex", "LWC", "REST API"],
-    github: "https://github.com/NicolasGSaid",
+      "Aplicação completa de TODO List com API em Python/FastAPI e interface moderna em TypeScript/React.",
+    image: "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=800&q=80",
+    tags: ["Python", "FastAPI", "TypeScript", "React"],
+    github: "https://github.com/NicolasGSaid/TodoCrudeAPI",
     featured: true,
   },
   {
-    slug: "projeto-mcp",
-    title: "Projeto MCP",
+    slug: "aulas-java-poo",
+    title: "Exercícios Java POO",
     description:
-      "Projeto desenvolvido com TypeScript explorando novas tecnologias e padrões de desenvolvimento.",
+      "Repositório dedicado ao registro dos exercícios de Java POO da universidade, demonstrando conceitos de orientação a objetos.",
+    image: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800&q=80",
+    tags: ["Java", "POO", "UNIP"],
+    github: "https://github.com/NicolasGSaid/AulasJavaPOO",
+    featured: false,
+  },
+  {
+    slug: "aulas-c",
+    title: "Programação em C",
+    description:
+      "Exercícios e projetos desenvolvidos em linguagem C, focados em estruturas de dados e algoritmos.",
     image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&q=80",
-    tags: ["TypeScript", "Node.js"],
-    github: "https://github.com/NicolasGSaid",
+    tags: ["C", "Algoritmos", "Estrutura de Dados"],
+    github: "https://github.com/NicolasGSaid/AulasC",
     featured: false,
   },
 ];

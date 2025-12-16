@@ -2,7 +2,40 @@
 
 /* ===== Design System: Future Dust Theme ===== */
 
+/* Light Mode */
 :root {
+  /* Background & Foreground */
+  --background: #fafafa;
+  --foreground: #171717;
+  
+  /* Accent Colors */
+  --accent: #7c3aed;
+  --accent-foreground: #fafafa;
+  --accent-secondary: #16a34a;
+  
+  /* Muted */
+  --muted: #f4f4f5;
+  --muted-foreground: #71717a;
+  
+  /* Card */
+  --card: #ffffff;
+  --card-foreground: #171717;
+  
+  /* Border */
+  --border: #e4e4e7;
+  --input: #e4e4e7;
+  --ring: #7c3aed;
+  
+  /* Destructive */
+  --destructive: #ef4444;
+  --destructive-foreground: #fafafa;
+  
+  /* Radius */
+  --radius: 0.75rem;
+}
+
+/* Dark Mode */
+.dark {
   /* Background & Foreground */
   --background: #0a0a0a;
   --foreground: #fafafa;
@@ -28,9 +61,6 @@
   /* Destructive */
   --destructive: #ef4444;
   --destructive-foreground: #fafafa;
-  
-  /* Radius */
-  --radius: 0.75rem;
 }
 
 @theme inline {
