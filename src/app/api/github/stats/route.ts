@@ -12,7 +12,7 @@ interface GitHubStats {
 
 export async function GET() {
   try {
-    const username = process.env.GITHUB_USERNAME || "NicolasDiasAlest";
+    const username = process.env.GITHUB_USERNAME || "NicolasGSaid";
 
     // Buscar dados do perfil
     const userResponse = await fetch(`https://api.github.com/users/${username}`, {

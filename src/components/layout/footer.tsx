@@ -2,9 +2,9 @@ import Link from "next/link";
 import { Github, Linkedin, Mail } from "lucide-react";
 
 const socialLinks = [
-  { href: "https://github.com/NicolasDiasAlest", icon: Github, label: "GitHub" },
+  { href: "https://github.com/NicolasGSaid", icon: Github, label: "GitHub" },
   { href: "https://linkedin.com/in/nicolasdiasdev", icon: Linkedin, label: "LinkedIn" },
-  { href: "mailto:nicolas.dias@alest.com.br", icon: Mail, label: "Email" },
+  { href: "mailto:pagamentosncs@gmail.com", icon: Mail, label: "Email" },
 ];
 
 const navLinks = [
@@ -82,9 +82,8 @@ export function Footer() {
           </p>
           <p className="text-sm text-muted-foreground">
             Feito com{" "}
-            <span className="text-accent">Next.js</span>,{" "}
-            <span className="text-accent">Tailwind CSS</span> e{" "}
-            <span className="text-accent-secondary">☕</span>
+            <span className="text-accent">Next.js</span> e{" "}
+            <span className="text-accent">Tailwind CSS</span>
           </p>
         </div>
       </div>

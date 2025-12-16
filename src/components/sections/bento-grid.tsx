@@ -8,7 +8,6 @@ import {
   Code2,
   Briefcase,
   Mail,
-  Music,
   Target,
 } from "lucide-react";
 import { cn } from "@/lib/utils";
@@ -70,7 +69,7 @@ export function BentoGrid() {
       {/* Grid 2x3 - Layout limpo */}
       <div className="grid gap-4 grid-cols-2 md:grid-cols-3">
         {/* Projeto em Destaque */}
-        <BentoCard href="https://github.com/NicolasDiasAlest/Automation-Boards-APP">
+        <BentoCard href="https://github.com/NicolasGSaid">
           <div className="flex items-center gap-2 text-xs text-muted-foreground">
             <Briefcase className="h-3.5 w-3.5" />
             <span>Projeto</span>
@@ -94,13 +93,13 @@ export function BentoGrid() {
         </BentoCard>
 
         {/* GitHub */}
-        <BentoCard href="https://github.com/NicolasDiasAlest">
+        <BentoCard href="https://github.com/NicolasGSaid">
           <div className="flex items-center gap-2 text-xs text-muted-foreground">
             <Github className="h-3.5 w-3.5" />
             <span>GitHub</span>
           </div>
           <p className="mt-3 font-mono text-sm text-accent">
-            <DecryptedText text="@NicolasDiasAlest" speed={40} />
+            <DecryptedText text="@NicolasGSaid" speed={40} />
           </p>
           <p className="text-xs text-muted-foreground">Projetos & código</p>
         </BentoCard>
@@ -143,16 +142,6 @@ export function BentoGrid() {
           <p className="font-mono text-xs text-accent">AWS Developer Associate</p>
         </BentoCard>
 
-        {/* YouTube Music */}
-        <BentoCard href="https://music.youtube.com">
-          <div className="flex items-center gap-2 text-xs text-muted-foreground">
-            <Music className="h-3.5 w-3.5 text-red-500" />
-            <span>YouTube Music</span>
-          </div>
-          <p className="mt-3 font-semibold text-sm">Ouvindo agora</p>
-          <p className="text-xs text-muted-foreground">🎵</p>
-        </BentoCard>
-
         {/* Contato - 2 colunas */}
         <BentoCard className="col-span-2 bg-gradient-to-r from-accent/10 to-accent-secondary/10">
           <div className="flex items-center justify-between">
@@ -165,7 +154,7 @@ export function BentoGrid() {
               <p className="text-xs text-muted-foreground">Aberto para projetos e oportunidades</p>
             </div>
             <a
-              href="mailto:nicolas.dias@alest.com.br"
+              href="mailto:pagamentosncs@gmail.com"
               className="rounded-lg bg-accent px-4 py-2 text-xs font-medium text-accent-foreground transition-colors hover:bg-accent/90"
             >
               Enviar email

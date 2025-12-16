@@ -2,14 +2,13 @@
 
 import { motion } from "framer-motion";
 import { MessageSquare, Star, Quote } from "lucide-react";
-import { BlurText } from "@/components/ui/blur-text";
 import { ShinyText } from "@/components/ui/shiny-text";
 
 const testimonials = [
   {
     id: 1,
-    name: "Carlos Silva",
-    role: "Tech Lead @ Nubank",
+    name: "Carlos S.",
+    role: "Desenvolvedor",
     message: "Nicolas é um desenvolvedor excepcional! Trabalhou comigo em um projeto complexo e entregou além das expectativas. Seu código é limpo e bem documentado.",
     rating: 5,
     avatar: "CS",
@@ -17,47 +16,47 @@ const testimonials = [
   },
   {
     id: 2,
-    name: "Ana Rodrigues",
-    role: "Product Manager @ iFood",
-    message: "Profissional dedicado e criativo. A interface que ele desenvolveu para nossa plataforma aumentou a conversão em 40%. Recomendo fortemente!",
+    name: "Ana R.",
+    role: "Product Manager",
+    message: "Profissional dedicado e criativo. A interface que ele desenvolveu para nossa plataforma aumentou a conversão significativamente. Recomendo fortemente!",
     rating: 5,
     avatar: "AR",
     date: "28 Out, 2024"
   },
   {
     id: 3,
-    name: "Pedro Santos",
-    role: "CTO @ Startup XYZ",
+    name: "Pedro M.",
+    role: "Gestor de TI",
     message: "Contratamos o Nicolas para construir nossa aplicação do zero. Ele entregou um produto robusto, escalável e com uma UX incrível. Voltarei a trabalhar com ele!",
     rating: 5,
-    avatar: "PS",
+    avatar: "PM",
     date: "10 Out, 2024"
   },
   {
     id: 4,
-    name: "Mariana Costa",
-    role: "Senior Developer @ Mercado Livre",
+    name: "Mariana L.",
+    role: "Desenvolvedora Senior",
     message: "Excelente conhecimento em React e Next.js. Nicolas tem uma capacidade única de resolver problemas complexos de forma elegante.",
     rating: 5,
-    avatar: "MC",
+    avatar: "ML",
     date: "22 Set, 2024"
   },
   {
     id: 5,
-    name: "Lucas Oliveira",
-    role: "Founder @ DevStudio",
+    name: "Lucas F.",
+    role: "Empreendedor",
     message: "Um dos melhores desenvolvedores frontend que já conheci. Seu portfólio fala por si só. Design impecável e performance excepcional.",
     rating: 5,
-    avatar: "LO",
+    avatar: "LF",
     date: "05 Set, 2024"
   },
   {
     id: 6,
-    name: "Juliana Ferreira",
-    role: "UX Designer @ Globo",
+    name: "Juliana C.",
+    role: "Designer",
     message: "Trabalhar com Nicolas foi uma experiência incrível. Ele transforma designs em realidade com perfeição pixel por pixel. Parceiro ideal para qualquer projeto!",
     rating: 5,
-    avatar: "JF",
+    avatar: "JC",
     date: "18 Ago, 2024"
   },
 ];
@@ -151,16 +150,14 @@ export default function GuestbookPage() {
               speed={3}
             />
           </div>
-          <BlurText
-            text="O que dizem sobre mim"
-            className="text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl"
-            delay={100}
-          />
+          <h1 className="text-4xl font-bold tracking-tight sm:text-5xl md:text-6xl">
+            O que dizem sobre mim
+          </h1>
           <motion.p
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ delay: 0.5, duration: 0.6 }}
-            className="mt-6 text-lg text-muted-foreground"
+            className="mt-4 text-lg text-muted-foreground"
           >
             Feedbacks de pessoas incríveis com quem tive o prazer de trabalhar
           </motion.p>

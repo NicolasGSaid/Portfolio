@@ -3,7 +3,7 @@
 import { useActionState } from "react";
 import { useFormStatus } from "react-dom";
 import { motion } from "framer-motion";
-import { Mail, Send, MapPin, Clock, CheckCircle, Loader2, AlertCircle } from "lucide-react";
+import { Mail, Send, MapPin, CheckCircle, Loader2, AlertCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -96,8 +96,8 @@ export default function ContactPage() {
               </div>
               <div>
                 <p className="text-sm text-muted-foreground">Email</p>
-                <a href="mailto:nicolas.dias@alest.com.br" className="text-lg font-medium hover:text-accent">
-                  <GradientText>nicolas.dias@alest.com.br</GradientText>
+                <a href="mailto:pagamentosncs@gmail.com" className="text-lg font-medium hover:text-accent">
+                  <GradientText>pagamentosncs@gmail.com</GradientText>
                 </a>
               </div>
             </div>
@@ -111,16 +111,6 @@ export default function ContactPage() {
                 <p className="text-lg font-medium">São Paulo, Brasil 🇧🇷</p>
               </div>
             </div>
-
-            <div className="flex items-start gap-4">
-              <div className="flex h-12 w-12 items-center justify-center rounded-xl bg-accent-secondary/10">
-                <Clock className="h-6 w-6 text-accent-secondary" />
-              </div>
-              <div>
-                <p className="text-sm text-muted-foreground">Disponibilidade</p>
-                <p className="text-lg font-medium">Seg-Sex, 9h-18h (UTC-3)</p>
-              </div>
-            </div>
           </div>
 
           <div className="mt-12 rounded-xl border border-dashed border-border p-6">
@@ -129,7 +119,7 @@ export default function ContactPage() {
               <a href="https://linkedin.com/in/nicolasdiasdev" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">
                 LinkedIn
               </a>{" "}ou{" "}
-              <a href="https://github.com/NicolasDiasAlest" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">
+              <a href="https://github.com/NicolasGSaid" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">
                 GitHub
               </a>.
             </p>

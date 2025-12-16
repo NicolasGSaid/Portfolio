@@ -108,7 +108,7 @@ export async function submitContactForm(
   try {
     await resend.emails.send({
       from: "Portfolio <onboarding@resend.dev>",
-      to: "nicolas.dias@alest.com.br",
+      to: "pagamentosncs@gmail.com",
       replyTo: email,
       subject: `[Portfolio] ${subject}`,
       html: `

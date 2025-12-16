@@ -15,7 +15,7 @@ const navLinks = [
 ];
 
 const socialLinks = [
-  { href: "https://github.com/NicolasDiasAlest", icon: Github, label: "GitHub" },
+  { href: "https://github.com/NicolasGSaid", icon: Github, label: "GitHub" },
   { href: "https://linkedin.com/in/nicolasdiasdev", icon: Linkedin, label: "LinkedIn" },
 ];
 

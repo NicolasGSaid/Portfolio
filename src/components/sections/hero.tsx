@@ -120,7 +120,7 @@ export function Hero() {
           {/* Social Links */}
           <div className="mt-6 flex items-center justify-center gap-4 lg:justify-start">
             <a
-              href="https://github.com/NicolasDiasAlest"
+              href="https://github.com/NicolasGSaid"
               target="_blank"
               rel="noopener noreferrer"
               className="text-muted-foreground transition-colors hover:text-foreground"

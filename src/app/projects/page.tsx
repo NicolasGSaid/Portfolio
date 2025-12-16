@@ -18,7 +18,7 @@ const projects = [
       "Aplicação de automação para Monday.com que sincroniza dados entre quadros distintos, eliminando entrada manual de dados e garantindo consistência de informações.",
     image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80",
     tags: ["Monday.com", "Automação", "API REST", "TypeScript"],
-    github: "https://github.com/NicolasDiasAlest/Automation-Boards-APP",
+    github: "https://github.com/NicolasGSaid",
     featured: true,
   },
   {
@@ -28,7 +28,7 @@ const projects = [
       "Sistema Enterprise de Gestão de Candidatos para Salesforce - 100% Completo com APIs, LWC, Batch Processing e Platform Events.",
     image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80",
     tags: ["Salesforce", "Apex", "LWC", "REST API"],
-    github: "https://github.com/NicolasDiasAlest/sistema-gestao-candidatos-salesforce",
+    github: "https://github.com/NicolasGSaid",
     featured: true,
   },
   {
@@ -38,7 +38,7 @@ const projects = [
       "Projeto desenvolvido com TypeScript explorando novas tecnologias e padrões de desenvolvimento.",
     image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&q=80",
     tags: ["TypeScript", "Node.js"],
-    github: "https://github.com/NicolasDiasAlest/ProjetoMCP",
+    github: "https://github.com/NicolasGSaid",
     featured: false,
   },
 ];
